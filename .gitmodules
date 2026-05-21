@@ -1,0 +1,4 @@
+[submodule "craftmon/src/bindings"]
+	path = craftmon/src/bindings
+	url = https://github.com/BitCraftToolBox/BitCraft_Bindings.git
+	branch = ts-region
